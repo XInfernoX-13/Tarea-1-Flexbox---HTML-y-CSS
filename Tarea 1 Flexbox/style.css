@@ -1,0 +1,47 @@
+* {
+    margin:0;
+    padding:0;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    background-color: rgb(9, 9, 114);
+    color: azure;
+    margin-bottom: 0%; /*En esto me ayudo la IA*/
+    margin-top: 0%; /*Esto me lo invente y funciono*/
+}
+
+.contenedor {
+    display: flex; 
+    justify-content: space-around; 
+    background-color: #eee;
+    padding: 20px;
+
+    
+}
+
+.caja {
+    width: 50%;
+    background: white;
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 4px 4px 4px #ccc; 
+    
+}
+
+.icono {
+    font-size: 40px;
+    display: block;
+    
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: rgb(9, 9, 114);
+    color: azure;
+    margin-top: 0px;
+    
+}
